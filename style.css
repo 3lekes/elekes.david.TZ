@@ -1,0 +1,41 @@
+*{
+    max-width: 1000px;
+    margin: auto;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body{
+    background-image: url(dolgozat_9_iru/dolgozat_9_iru/kepek/footer/body.png);
+    font-size: 15x;
+    color: black;
+    text-indent: 1.6px;
+}
+
+h1{
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 3px;
+    padding: 10px;
+    color: black;
+    font-size: 35px;
+}
+
+.linkek{
+    padding: 10px;
+}
+
+a{
+    font-weight: bold;
+    color: ;
+    text-decoration: none;
+    border: 1px solid rgb(1, 1, 50,);
+    background-color: slategray;
+    margin: 3px;
+    padding: 3px;
+    font-size: 13px;
+    border-radius: 10%;
+    text-align: center;
+
+}
